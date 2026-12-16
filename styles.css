@@ -26,7 +26,7 @@ a{color:inherit}
 .menu-button span{display:block;width:24px;height:2px;background:#fff;margin:5px 0}
 
 .hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 62%,#454038 100%);color:#fff;overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:1.12fr .72fr;gap:64px;align-items:center;padding:76px 0 88px}
+.hero-grid{display:grid;grid-template-columns:1.02fr .92fr;gap:52px;align-items:center;padding:76px 0 88px}
 .eyebrow{margin:0 0 18px;text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;font-weight:800;color:var(--amber);display:flex;align-items:center;gap:10px}
 .eyebrow.dark{color:var(--amber-dark)}
 .status-dot{width:9px;height:9px;border-radius:50%;background:#34d399;box-shadow:0 0 0 5px rgba(52,211,153,.18)}
@@ -168,8 +168,8 @@ h1{font-family:Fraunces,Georgia,serif;font-size:clamp(3.2rem,7vw,5.6rem);font-we
 @media (max-width:680px){.back-to-top{right:16px;bottom:16px;width:48px;height:48px}}
 @media (prefers-reduced-motion:reduce){.back-to-top{transition:none}}
 
-.portrait-card{margin:0;background:#fff;border-radius:26px;padding:12px;box-shadow:var(--shadow);transform:rotate(1.2deg);width:min(420px,100%);justify-self:center}
-.portrait-card img{border-radius:18px;aspect-ratio:1/1;object-fit:cover;object-position:center 18%;width:100%}
+.portrait-card{margin:0;background:#fff;border-radius:26px;padding:12px;box-shadow:var(--shadow);transform:rotate(1.2deg);width:min(470px,100%);justify-self:center}
+.portrait-card img{display:block;border-radius:18px;width:100%;height:auto}
 .portrait-card figcaption{display:grid;gap:1px;padding:16px 8px 8px;color:var(--ink)}
 .portrait-card figcaption span{color:var(--muted);font-size:.92rem}
-@media (max-width:900px){.portrait-card{max-width:340px}}
+@media (max-width:900px){.portrait-card{max-width:360px}}
