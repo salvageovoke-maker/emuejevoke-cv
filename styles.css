@@ -188,3 +188,6 @@ h1{font-family:Fraunces,Georgia,serif;font-size:clamp(3.2rem,7vw,5.6rem);font-we
 
 .service-icon{display:grid;place-items:center;width:58px;height:58px;margin-bottom:20px;border-radius:18px;background:#f3e8d2;color:var(--amber-dark);border:1px solid rgba(196,154,58,.45)}
 .service-card:hover .service-icon{background:var(--navy);color:var(--amber)}
+
+.button-whatsapp{background:#25d366;color:#123524;border:1px solid #25d366;display:inline-flex;align-items:center;gap:10px}
+.button-whatsapp:hover{background:#1fb857;color:#0d2b1d}
