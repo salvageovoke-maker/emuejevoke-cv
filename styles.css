@@ -174,7 +174,7 @@ h1{font-family:Fraunces,Georgia,serif;font-size:clamp(3.2rem,7vw,5.6rem);font-we
 .portrait-card figcaption span{color:var(--muted);font-size:.92rem}
 @media (max-width:900px){.portrait-card{max-width:360px}}
 
-.services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .service-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease}
 .service-card:hover{transform:translateY(-4px);box-shadow:0 18px 42px rgba(37,37,37,.14)}
 .service-card h3{font-size:1.3rem;margin-bottom:10px}
