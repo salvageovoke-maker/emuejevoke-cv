@@ -24,6 +24,7 @@ Plain HTML, CSS and JavaScript. No build step is required. The site is hosted wi
 - `styles.css` layout and responsive design
 - `script.js` mobile menu, reveal animation and footer year
 - `Emuejevoke_Salvage_CV.pdf` downloadable CV
+- `og-image.jpg` social share preview image
 
 ## Contact
 
