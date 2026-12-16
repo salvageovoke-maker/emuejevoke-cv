@@ -25,6 +25,7 @@ Plain HTML, CSS and JavaScript. No build step is required. The site is hosted wi
 - `script.js` mobile menu, reveal animation and footer year
 - `Emuejevoke_Salvage_CV.pdf` downloadable CV
 - `og-image.jpg` social share preview image
+- `profile-hero.jpg` hero portrait photograph
 - `logo.png` ES monogram header logo
 - `favicon.png` and `apple-touch-icon.png` site icons
 
