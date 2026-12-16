@@ -47,8 +47,8 @@ h1{font-family:Fraunces,Georgia,serif;font-size:clamp(3.2rem,7vw,5.6rem);font-we
 .hero-proof li{display:grid;gap:3px}
 .hero-proof strong{font-size:.98rem}
 .hero-proof span{color:#aec2dc;font-size:.86rem;line-height:1.45}
-.portrait-card{margin:0;background:#fff;border-radius:26px;padding:12px;box-shadow:var(--shadow);transform:rotate(1.2deg)}
-.portrait-card img{border-radius:18px;aspect-ratio:900/1062;object-fit:cover;width:100%}
+.portrait-card{margin:0;background:#fff;border-radius:26px;padding:12px;box-shadow:var(--shadow);transform:rotate(1.2deg);width:min(380px,100%);justify-self:center}
+.portrait-card img{border-radius:18px;aspect-ratio:720/900;object-fit:cover;width:100%}
 .portrait-card figcaption{display:grid;gap:1px;padding:16px 8px 8px;color:var(--ink)}
 .portrait-card figcaption span{color:var(--muted);font-size:.92rem}
 
@@ -144,7 +144,7 @@ h1{font-family:Fraunces,Georgia,serif;font-size:clamp(3.2rem,7vw,5.6rem);font-we
 }
 @media (max-width:920px){
   .hero-grid{grid-template-columns:1fr;gap:44px;padding:56px 0 76px}
-  .portrait-card{max-width:440px}
+  .portrait-card{max-width:320px}
   .practice,.about-grid,.credential-grid,.contact-grid{grid-template-columns:1fr}
   .project-grid,.skill-grid{grid-template-columns:1fr 1fr}
   .job{grid-template-columns:1fr;gap:8px}
