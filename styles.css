@@ -168,18 +168,8 @@ h1{font-family:Fraunces,Georgia,serif;font-size:clamp(3.2rem,7vw,5.6rem);font-we
 @media (max-width:680px){.back-to-top{right:16px;bottom:16px;width:48px;height:48px}}
 @media (prefers-reduced-motion:reduce){.back-to-top{transition:none}}
 
-.hero-visual{position:relative;width:min(440px,100%);min-height:560px;justify-self:center}
-.hero-ring{position:absolute;inset:18px 8px auto;width:400px;height:400px;max-width:92%;aspect-ratio:1;border:2px solid rgba(196,154,58,.75);border-radius:50%;margin:auto;box-shadow:0 0 0 18px rgba(196,154,58,.07),inset 0 0 80px rgba(196,154,58,.10)}
-.hero-ring::after{content:"";position:absolute;inset:22px;border:1px dashed rgba(247,241,229,.22);border-radius:50%}
-.portrait-arch{position:relative;z-index:1;margin:34px auto 0;width:min(360px,84%);height:500px;overflow:hidden;border-radius:190px 190px 30px 30px;border:3px solid rgba(247,241,229,.88);box-shadow:0 34px 70px rgba(0,0,0,.38);background:#37332d}
-.portrait-arch img{width:100%;height:100%;object-fit:cover;object-position:center 16%}
-.portrait-arch::after{content:"";position:absolute;inset:auto 0 0;height:34%;background:linear-gradient(transparent,rgba(37,37,37,.72));pointer-events:none}
-.hero-badge{position:absolute;z-index:3;top:64px;right:2px;width:72px;height:72px;border-radius:20px;display:grid;place-items:center;color:var(--amber);background:rgba(37,37,37,.88);border:1px solid rgba(196,154,58,.65);box-shadow:0 18px 38px rgba(0,0,0,.32);transform:rotate(4deg)}
-.hero-checks{position:absolute;z-index:3;right:-6px;bottom:118px;list-style:none;margin:0;padding:16px 18px;display:grid;gap:10px;background:rgba(37,37,37,.90);border:1px solid rgba(255,255,255,.16);border-radius:18px;box-shadow:0 22px 44px rgba(0,0,0,.34);font-size:.88rem;font-weight:650;color:#f7f1e5;backdrop-filter:blur(10px)}
-.hero-checks li{display:flex;align-items:center;justify-content:space-between;gap:22px;white-space:nowrap}
-.hero-checks span{display:grid;place-items:center;width:20px;height:20px;border:1.5px solid var(--amber);border-radius:50%;color:var(--amber);font-size:.72rem;line-height:1}
-.hero-nameplate{position:absolute;z-index:3;left:0;bottom:34px;display:grid;gap:2px;padding:15px 18px;background:rgba(247,241,229,.96);color:var(--ink);border-radius:16px;box-shadow:0 20px 42px rgba(0,0,0,.30)}
-.hero-nameplate strong{font-family:Fraunces,Georgia,serif;font-size:1.08rem}
-.hero-nameplate span{color:#6b6257;font-size:.84rem}
-@media (max-width:900px){.hero-visual{min-height:520px}.portrait-arch{height:460px}.hero-checks{right:0;bottom:104px}.hero-nameplate{left:0;bottom:24px}}
-@media (max-width:520px){.hero-visual{min-height:480px}.hero-ring{width:320px;height:320px}.portrait-arch{width:min(300px,80%);height:420px;margin-top:28px}.hero-badge{top:48px;right:0;width:58px;height:58px;border-radius:16px}.hero-checks{right:0;bottom:88px;padding:12px 14px;font-size:.78rem;gap:8px}.hero-nameplate{left:0;bottom:12px;padding:12px 14px}.hero-nameplate strong{font-size:.98rem}.hero-nameplate span{font-size:.76rem}}
+.portrait-card{margin:0;background:#fff;border-radius:26px;padding:12px;box-shadow:var(--shadow);transform:rotate(1.2deg);width:min(420px,100%);justify-self:center}
+.portrait-card img{border-radius:18px;aspect-ratio:1/1;object-fit:cover;object-position:center 18%;width:100%}
+.portrait-card figcaption{display:grid;gap:1px;padding:16px 8px 8px;color:var(--ink)}
+.portrait-card figcaption span{color:var(--muted);font-size:.92rem}
+@media (max-width:900px){.portrait-card{max-width:340px}}
