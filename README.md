@@ -12,6 +12,7 @@ Live site: https://salvageovoke-maker.github.io/
 - Technical and creative skills
 - Education and certifications
 - Contact links
+- Downloadable CV in PDF format
 
 ## Built with
 
@@ -22,6 +23,7 @@ Plain HTML, CSS and JavaScript. No build step is required. The site is hosted wi
 - `index.html` page content
 - `styles.css` layout and responsive design
 - `script.js` mobile menu, reveal animation and footer year
+- `Emuejevoke_Salvage_CV.pdf` downloadable CV
 
 ## Contact
 
