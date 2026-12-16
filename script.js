@@ -31,3 +31,22 @@ if ('IntersectionObserver' in window) {
 }
 
 document.querySelector('#year').textContent = new Date().getFullYear();
+
+const siteHeader = document.querySelector('.site-header');
+const backToTop = document.querySelector('.back-to-top');
+
+function updateScrollControls() {
+  const y = window.scrollY || document.documentElement.scrollTop;
+  if (siteHeader) siteHeader.classList.toggle('scrolled', y > 8);
+  if (backToTop) backToTop.classList.toggle('visible', y > 600);
+}
+
+window.addEventListener('scroll', updateScrollControls, { passive: true });
+updateScrollControls();
+
+if (backToTop) {
+  backToTop.addEventListener('click', () => {
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+  });
+}
