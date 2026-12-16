@@ -185,3 +185,6 @@ h1{font-family:Fraunces,Georgia,serif;font-size:clamp(3.2rem,7vw,5.6rem);font-we
 .service-card .project-link{margin-top:auto}
 @media (max-width:1080px){.services-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.services-grid{grid-template-columns:1fr}}
+
+.service-icon{display:grid;place-items:center;width:58px;height:58px;margin-bottom:20px;border-radius:18px;background:#f3e8d2;color:var(--amber-dark);border:1px solid rgba(196,154,58,.45)}
+.service-card:hover .service-icon{background:var(--navy);color:var(--amber)}
