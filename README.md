@@ -2,7 +2,7 @@
 
 Professional portfolio website for Emuejevoke Salvage, Electrical Engineering Technologist and Distribution Substation Operator Technician at BEDC, based in Delta State, Nigeria.
 
-Live site: https://salvageovoke-maker.github.io/
+Live site: https://emuejevoke.cv/
 
 ## Contents
 
